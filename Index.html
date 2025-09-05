@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Navigation-->  
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#hero"></a> Home</li>    
+                <li><a href="#about"></a>About</li>
+                <li><a href="#Project"></a>Project</li>
+                <li><a href="#contact"></a>Project</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Hero Section-->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="highlight">Sidney Wilson</span></h1>
+            <p>Aspiring web developer | Creative Thinker | Problem Solver</p>
+            <button id="exploreBtn">Explore my work</button>
+        </div>
+    </section>
+    <!--About Section-->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <img src="https://picsum.photos/200" alt="My Photo">
+            <p><em>
+                Hi am  a Passionate learner exploring the world of web development andprogremming in alice.
+                I enjoy creating beautiful,funtional websites ,animations and experimenting with new ideas.
+                This Portfolio showcase my journey, as I grow into a Professional developer as well a Programmer.   
+            </em></p>
+        </div>
+    </section>
+    <!--Projects Section-->
+    <section>
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>A clean personal website built with HTML,CSS, and Javascript</p>
+            </div>
+            <div class="project-card">
+                <h3>Javascript</h3>
+                <p>A fun interactive game coded with vanilla javasccript</p>
+            </div>
+            <div class="project-card">
+                <h3>Interactive Story</h3>
+                <p>Choose your own adventure project using HTML+Js</p>
+            </div>
+        </div>
+    </section>
+    <!--Contact Section-->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" name="text" id="text">
+            <input type="email" name="email" id="email">
+            <textarea name="textarea" id="textarea"></textarea>
+            <button class="submitBtn">Send Message</button>
+        </form>
+        <p class="status"></p>
+    </section>
+    <!--Footer-->
+    <footer>
+        <p>&copy;2025 My Portfolio \ built with using HTML,CSS and Javascript</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
